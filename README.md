@@ -29,7 +29,7 @@ Most beginners learning cybersecurity quit before finishing their first lab — 
 | **SOC Blue Team (`/siem`)** | 8 | DMARC/DKIM Email Forensics, Macro Triage, DNS C2 Hunting, WAF Log Auditing |
 | **Chained Boss Scenarios** | 2 | **MedVault Health Cloud** & **AeroGrid Energy Cloud** (multi-stage discovery -> exploit -> pivot) |
 
-See [CURRICULUM.md](./CURRICULUM.md) for the complete module breakdown and [ARCHITECTURE.md](./ARCHITECTURE.md) for how the split Cloudflare Pages + Render stack stays reliable on a ₹0 budget.
+See [CURRICULUM.md](./CURRICULUM.md) for the complete module breakdown across all 4 environments and Boss Chains.
 
 ---
 
