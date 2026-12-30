@@ -50,4 +50,4 @@ All banking, e-commerce, enterprise, healthcare, and energy applications on **BE
 
 ---
 
-Built by **[Arnab Halder](https://github.com/ArnabHalder-CS)** (`@thecybercore04`).
+Built by **[Arnab Halder](https://github.com/ArnabHalder-CS)** (`@thecybercore_`).
